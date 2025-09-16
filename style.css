@@ -1,0 +1,30 @@
+body {
+  margin: 0;
+  background: #1a1a1a;
+  color: #ddd;
+  font-family: "Courier New", monospace;
+  text-align: center;
+}
+
+h1 {
+  color: #c96;
+  margin: 10px 0;
+}
+
+p {
+  color: #888;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+#hud {
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+canvas {
+  display: block;
+  margin: 0 auto;
+  border: 2px solid #333;
+  background: #111;
+}
